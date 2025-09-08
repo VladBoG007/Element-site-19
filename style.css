@@ -1,0 +1,21 @@
+.grid-center{
+	margin-top: 4px;
+	display: grid;
+	align-items: center;
+	justify-items: center;
+	background-color: #3F396F;
+	border-radius: 8px;
+	height: 80px;
+}
+.grid-item{
+	display: grid;
+	place-items: center;
+	height: 50px;
+	width: 50px;
+	border-radius: 8px;
+	background-color: #FF9950;
+}
+.icon{
+	color: #3F396F;
+	font-size: 20px;
+}
